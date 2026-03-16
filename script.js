@@ -1,0 +1,1 @@
+function generate(){let idea=document.getElementById:("idea").value;let result="video script Idea: "+idea+"\n\nStart video with strong hook: Then explain the idea step by step and end with call to action.";document.getElementById("result").innerText=result;}
